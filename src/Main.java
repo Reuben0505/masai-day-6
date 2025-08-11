@@ -65,6 +65,30 @@ public class Main {
         students.put(103,"Reuben3");
         System.out.println(students.get(103));
         System.out.println(students);
+        System.out.println();
+
+        Map<String , Integer> teacher = new HashMap<>();
+        teacher.put("Reuben1",101);
+        teacher.put("Reuben2",102);
+        teacher.put("Reuben3",103);
+        System.out.println(teacher);
+
+        Set<String> keySet = teacher.keySet();
+        for(String key : teacher.keySet()){
+            System.out.print(key + "=>" + teacher.get(key) + " ");
+        }
+        System.out.println();
+
+        for(Map.Entry<String,Integer> entry : teacher.entrySet()){
+            System.out.print(entry.getKey() + "=>" + entry.getValue()+ " ");
+        }
+        System.out.println();
+
+        Map<String,Employee> empRecord = new HashMap<>();
+        empRecord.put("Employee1 ",new Employee(001,"Reuben1",10000000.00));
+        empRecord.put("Employee2 ",new Employee(002,"Reuben2",20000000.00));
+        empRecord.put("Employee3 ",new Employee(003,"Reuben3",30000000.00));
+        System.out.println(empRecord);
 
     }
 }
